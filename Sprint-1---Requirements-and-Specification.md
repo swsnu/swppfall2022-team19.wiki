@@ -227,6 +227,8 @@ When the user clicks the ‘No’ Button then the user should stay on the User P
 When the user clicks the Cancel Button, the user stays in User Personal Page.
 
 ## User interface requirements
+![스프린트1 목업 링크](https://user-images.githubusercontent.com/104995652/196046429-393d04d4-fd1e-47dc-a6b0-649891064547.png)
+
 ## Discussion for future iterations
 We are considering to put a Like Button on each products so that user can track which product they prefer in their Personal Page. The number of likes in each product may be used as a scale to sort products. 
 Since there is a Login function, we are considering implementing Account sign out in the Personal Page. 
@@ -235,6 +237,7 @@ If possible, we plan to do NLP on the comments to extract keywords that are rele
 
 
 ## Implementation Plan
+<img width="249" alt="화면 캡처 2022-10-17 012031" src="https://user-images.githubusercontent.com/104995652/196046470-fc8bc588-1449-4038-b1da-8549c8b238d3.png">
 
 
 
