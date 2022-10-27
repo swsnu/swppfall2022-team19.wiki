@@ -156,7 +156,8 @@ Acceptance Test:
 	Then the user can see the Rating Form and submit button
 	
 ## COMMENT
-	Feature1): Posts comment on detail page
+
+Feature1): Posts comment on detail page
 Actors: Regular user
 Precondition: User is logged in
 Trigger: User click Post Button beside the comment input box
