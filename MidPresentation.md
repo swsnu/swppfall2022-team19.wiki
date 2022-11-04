@@ -20,6 +20,7 @@ TEST: If user submits survey, it redirects to Main page.
 
 ### User survey Page
 The User Information Page provides some questions to get specific user information. The answers are stored in the user database.
+
 TEST: If user submits survey, it redirects to Main page. 
 
 ### Main Page
