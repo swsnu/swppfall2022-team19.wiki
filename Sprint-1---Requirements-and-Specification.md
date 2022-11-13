@@ -3,6 +3,7 @@
 Requirements and Specification
 11/13/2022
 
+
 ## Project Abstract
  We develop a website that quickly and easily evaluates lunch box products of CU in convenience stores in Korea easily and quickly. On this website, users can check the latest and popular lunch boxes from each of the three companies. The user can view the ratings for all the lunch box products, log in, and leave their own ratings. When evaluating a product, the evaluation is based on taste, cost-effectiveness, and repurchase intentions. Thus, the average of the total score of the evaluation score is set to the total rating. On the Product Details page, there is brief information on the product, evaluation scores, and comments section of the product to freely exchange opinions on the product. The user can check the products they reviewed and comments they left in their personal page. Moreover, the product recommendations are made based on the evaluation data they wrote.
 
@@ -11,11 +12,12 @@ Customers are people who want to check the rating of convenience store products 
 
 ## Competitive Landscape
 GS, 7-Eleven, CU provides a list of new and differentiated products in their existing convenience store websites. Specifically, CU provides detailed information for each of their products, and 7-Eleven has a function to indicate preference through the Like Button. However, the three websites above are focused mainly on product details and it is difficult to find customers' reviews. Also, there is a website called "펴늬," which provides discount information on convenience store products. Still, it is difficult to find out actual consumers' reviews about the products. There are also minor galleries, but the product review and comparison is hard and unclear. 
-Our website focuses on the 'Product Evaluation and Review Sharing' feature and ‘Product recommendation’ that is lacking in the existing market. Product is evaluated based on consumers’ ratings according to specific standardized questions which are befitting its category. Evaluations including the ratings and short comments are shared through the review list section. Also, consumers can get product recommendations based on their personal information they provided when signing up, and the ratings they have made. There is also a small section where you can get one exact recommended product depending on one’s personal situation such as mood. Therefore, we believe that our website would provide a clearer and user focused convenience store review products information and also a suitable recommendation function to engage the users. 
+Our website focuses on the <span style='background-color: #f1f8ff'>
+'Product Evaluation and Review Sharing' feature and ‘Product recommendation’ that is lacking in the existing market. Product is evaluated based on consumers’ ratings according to specific standardized questions which are befitting its category. Evaluations including the ratings and short comments are shared through the review list section. Also, consumers can get product recommendations based on their personal information they provided when signing up, and the ratings they have made. There is also a small section where you can get one exact recommended product depending on one’s personal situation such as mood.</span> Therefore, we believe that our website would provide a clearer and user focused convenience store review products information and also a suitable recommendation function to engage the users. 
 
 
 ## User stories
-Regular user here refers to users who want to view or write a review for the product. The product referred below refers to the lunch box. 
+<span style='background-color: #f1f8ff'> Regular user here refers to users who want to view or write a review for the product. The product referred below refers to the lunch box. </span>
 
 ***
 
