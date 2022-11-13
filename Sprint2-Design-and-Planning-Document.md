@@ -210,7 +210,7 @@ Challenges in sprint3 are expected when using the same model in several pages. W
 
 
 ## Testing Plan 
-
+### Testing plan and Testing will be implemented until Wednesday, 15th Nov. Below parts will be fixed later. 
  
 1. Unit Testing 
 We plan to test every component and module when they are implemented. The expected coverage is over 90%. The following are the modules we would like to use for the test. 
@@ -226,3 +226,5 @@ The APIs would be tested using mock data. We expect to test authentication and f
 We would use Cucumber testing to understand how the application should behave. We would specifically use Cucumber for acceptance testing. Using the user stories written in Sprint 1, we would utilize them in sprint 5. The following are the tool used for each test. 
 - Acceptance Testing: Cucumber 
 - Integration Testing: Travis CI
+
+
