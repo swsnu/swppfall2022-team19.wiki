@@ -32,12 +32,12 @@ Then the user will see an Alert message.
 	
  
 ### Feature 2 : Sign Up
-Actors: Regular Users
-Precondition: Users who are not registered.
-Trigger: Click Register Button in SignUp Page. 
-Scenario: get user information and responses for user survey which will be used for recommendation, After registration, automatically direct to SignIn Page.
-Exceptions: Users who were registered before.
-Acceptance Test: 
+- Actors: Regular Users
+- Precondition: Users who are not registered.
+- Trigger: Click Register Button in SignUp Page. 
+- Scenario: get user information and responses for user survey which will be used for recommendation, After registration, automatically direct to SignIn Page.
+- Exceptions: Users who were registered before.
+- Acceptance Test: 
 When the user enter valid input, especially when users try to use UserID that was not used by other users, 
 Then the user will see an alert that shows the user is successfully registered.
 Then the user is directed to the SignIn page.
