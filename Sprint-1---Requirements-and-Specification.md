@@ -133,7 +133,7 @@ Then the user should see the details of the product, a button “내 평가 남�
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
   2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed._
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -146,7 +146,7 @@ Then the user should see the details of the product, review left by the user, an
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
   2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed._
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -159,7 +159,7 @@ Then the user should see the details of the product, review left by the user, an
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
   2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The review will be deleted if user clicks “평가 삭제” button. Then, the view will show “내 평가 남기러 가기'' button just like Feature 1._
-  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed._
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
 Then the user should see the details of the product, review left by the user, and a list of reviews.
