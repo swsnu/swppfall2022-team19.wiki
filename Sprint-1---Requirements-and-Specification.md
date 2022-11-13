@@ -25,9 +25,9 @@ _Our website focuses on the 'Product Evaluation and Review Sharing' feature and 
 ### Feature 1: Sign In
 - Actors: Regular Users
 - Precondition: Users who are not logged in.
-_- Trigger: By default, users enter the SignIn Page at first. _
-_- Scenario: Users will enter sign in information._
-_- Exceptions: Users who are not registered yet cannot log in._
+- _Trigger: By default, users enter the SignIn Page at first. _
+- _Scenario: Users will enter sign in information._
+- _Exceptions: Users who are not registered yet cannot log in._
 - Acceptance Test: 
 When the user enter wrong Sign In Information, 
 Then the user will see an Alert message.
@@ -36,7 +36,7 @@ Then the user will see an Alert message.
 ### _Feature 2 : Sign Up_
 - Actors: Regular Users
 - Precondition: Users who are not registered.
-- Trigger: _Click Register Button in SignUp Page. 
+- Trigger: _Click Register Button in SignUp Page._
 - Scenario: get user information and responses for user survey which will be used for recommendation, After registration, automatically direct to SignIn Page.
 - Exceptions: Users who were registered before.
 - Acceptance Test: 
@@ -132,8 +132,8 @@ Then the user should see the details of the product, a button “내 평가 남�
 - Trigger: User clicks the image of Product in Category Page or User Page.
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -145,8 +145,8 @@ Then the user should see the details of the product, review left by the user, an
 - Trigger: User clicks “평가 수정”button in their posted review
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -158,8 +158,8 @@ Then the user should see the details of the product, review left by the user, an
 - Trigger: User clicks “평가 삭제”button in their posted review
 - Scenario: 
   1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The review will be deleted if user clicks “평가 삭제” button. Then, the view will show “내 평가 남기러 가기'' button just like Feature 1._
-  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  2. _Since the user has rated the product, the review posted by the user will be shown on the right side. The review will be deleted if user clicks “평가 삭제” button. Then, the view will show “내 평가 남기러 가기'' button just like Feature 1._
+  3. _The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
 Then the user should see the details of the product, review left by the user, and a list of reviews.
