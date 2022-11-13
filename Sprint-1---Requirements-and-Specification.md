@@ -175,8 +175,7 @@ Scenario:
 A newly made review will be added to the top of the review list.
 Exceptions: 
 Acceptance Test: 
-	When the user clicks Save Button then a user will see a new review in the
-review list
+	When the user clicks Save Button then a user will see a new review in the review list
 
 ### Feature 2: Filter reviews
 Actors: Regular user
@@ -189,7 +188,7 @@ Acceptance Test:
 When the user clicks Recent Button then a user will see reviews in an order of time starting from the most recent one. 
 When the user clicks Most Liked Button then a user will see reviews in an order that are most liked.
 	
-	Feature 3: Click Like Button for reviews in the review list
+### Feature 3: Click Like Button for reviews in the review list
 Actors: Regular user
 Precondition: Users who are logged in.
 Trigger: User clicks Save Button after rating.
@@ -217,15 +216,15 @@ Page of that product.
 
 
 ### Feature 2: See Review that a user liked
-Actors: Regular user
-Precondition: User is logged in
-Trigger: User clicks the myPage Button
-Scenario: 
+* Actors: Regular user
+* Precondition: User is logged in
+* Trigger: User clicks the myPage Button
+* Scenario: 
 The reviews that the user liked are shown beneath the list of products the user rated.
 The reviews are shown in order of time.(the recent one at the top)
 5 reviews are shown for each page. By using the index, the user can see the previous reviews.
-Exceptions: No exceptions.
-Acceptance Test: 
+* Exceptions: No exceptions.
+* Acceptance Test: 
 When the user gets into My Page, then the user should see the
 reviews the user liked with the recent ones on top.
 When the user clicks the index number, then the user should see the reviews that are written more earlier.
