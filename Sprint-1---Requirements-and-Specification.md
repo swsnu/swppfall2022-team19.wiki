@@ -16,7 +16,7 @@ Our website focuses on the <span style='color: blue'> 'Product Evaluation and Re
 
 
 ## User stories
-<span style='background-color: #f1f8ff'> Regular user here refers to users who want to view or write a review for the product. The product referred below refers to the lunch box. </span>
+<span style="color: #f1f8ff"> Regular user here refers to users who want to view or write a review for the product. The product referred below refers to the lunch box. </span>
 
 ***
 
