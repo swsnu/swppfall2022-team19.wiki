@@ -11,7 +11,8 @@ Requirements and Specification
 Customers are people who want to check the rating of convenience store products and participate in the review. Also, for people who want to get information about the new products quickly and want to get a recommendation for products that suit them.
 
 ## Competitive Landscape
-GS, 7-Eleven, CU provides a list of new and differentiated products in their existing convenience store websites. Specifically, CU provides detailed information for each of their products, and 7-Eleven has a function to indicate preference through the Like Button. However, the three websites above are focused mainly on product details and it is difficult to find customers' reviews. Also, there is a website called "펴늬," which provides discount information on convenience store products. Still, it is difficult to find out actual consumers' reviews about the products. There are also minor galleries, but the product review and comparison is hard and unclear. 
+GS, 7-Eleven, CU provides a list of new and differentiated products in their existing convenience store websites. Specifically, CU provides detailed information for each of their products, and 7-Eleven has a function to indicate preference through the Like Button. However, the three websites above are focused mainly on product details and it is difficult to find customers' reviews. Also, there is a website called "펴늬," which provides discount information on convenience store products. Still, it is difficult to find out actual consumers' reviews about the products. There are also minor galleries, but the product review and comparison is hard and unclear.  
+
 _Our website focuses on the 'Product Evaluation and Review Sharing' feature and ‘Product recommendation’ that is lacking in the existing market. Product is evaluated based on consumers’ ratings according to specific standardized questions which are befitting its category. Evaluations including the ratings and short comments are shared through the review list section. Also, consumers can get product recommendations based on their personal information they provided when signing up, and the ratings they have made. There is also a small section where you can get one exact recommended product depending on one’s personal situation such as mood. Therefore, we believe that our website would provide a clearer and user focused convenience store review products information and also a suitable recommendation function to engage the users._ 
 
 
@@ -32,7 +33,7 @@ When the user enter wrong Sign In Information,
 Then the user will see an Alert message.
 	
  
-_### Feature 2 : Sign Up_
+### _Feature 2 : Sign Up_
 - Actors: Regular Users
 - Precondition: Users who are not registered.
 - Trigger: _Click Register Button in SignUp Page. 
@@ -52,7 +53,7 @@ Then the user is directed to the SignIn page.
 - Exceptions: No Searching keywords are entered and click Searching Button.
 - Acceptance Test: When the user enters more than one key word and clicks Search Button in Header, then users will direct to pages with a grid list of products. The products are shown in lexicographical order.
  
-_### Feature 2: Home Button (Logo Button)_
+### _Feature 2: Home Button (Logo Button)_
 - Actors: Regular Users 
 - Precondition: Users who are logged in.
 - Trigger: Click Home Button in Header. 
@@ -117,9 +118,9 @@ When the user clicks on the Image then the user should see the Product Detail Pa
 - Precondition: Users who are logged in.
 - Trigger: the user clicks “내 평가 남기러 가기” button
 - Scenario: 
-1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-2. The right side shows a button for rating. If the user clicks “내 평가 남기러 가기''button, user will see a total of five questions, a place to post picture and comment. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory.
-3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. 
+  1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
+  2. The right side shows a button for rating. If the user clicks “내 평가 남기러 가기''button, user will see a total of five questions, a place to post picture and comment. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory.
+  3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. 
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -130,9 +131,9 @@ Then the user should see the details of the product, a button “내 평가 남�
 - Precondition: Users who are logged in.
 - Trigger: User clicks the image of Product in Category Page or User Page.
 - Scenario: 
-1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-_2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-_3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
+  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
+  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -143,9 +144,9 @@ Then the user should see the details of the product, review left by the user, an
 - Precondition: Users who are logged in. 
 - Trigger: User clicks “평가 수정”button in their posted review
 - Scenario: 
-1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-_2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
-_3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
+  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The first three questions will be the same for all products, but the questions for the last two products will differ by product’s subcategory. It also shows a picture if the user has posted a picture, and a comment._
+  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Exceptions: None
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
@@ -156,9 +157,9 @@ Then the user should see the details of the product, review left by the user, an
 - Precondition: Users who are logged in.
 - Trigger: User clicks “평가 삭제”button in their posted review
 - Scenario: 
-1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
-_2. Since the user has rated the product, the review posted by the user will be shown on the right side. The review will be deleted if user clicks “평가 삭제” button. Then, the view will show “내 평가 남기러 가기'' button just like Feature 1._
-_3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
+  1. Half of the left side of the page shows the detailed information of the product like product name, price, picture, details and rating of the total review. 
+  _2. Since the user has rated the product, the review posted by the user will be shown on the right side. The review will be deleted if user clicks “평가 삭제” button. Then, the view will show “내 평가 남기러 가기'' button just like Feature 1._
+  _3. The average rating will be shown below the ratingform and product details. Furtherdown the page, all the ratings will be listed. _
 - Acceptance Test: 
 When the user clicks the Picture of the product. 
 Then the user should see the details of the product, review left by the user, and a list of reviews.
@@ -212,7 +213,7 @@ When a user clicks the product, then the user should see the Product Detail
 Page of that product.
 
 
-_### Feature 2: See Review that a user liked_
+### _Feature 2: See Review that a user liked_
 - Actors: Regular user
 - Precondition: User is logged in
 - Trigger: User clicks the myPage Button
