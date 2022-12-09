@@ -16,6 +16,9 @@ Here is E-R(Entity Relationship) diagram for model design.
 <img width="996" alt="스크린샷 2022-11-13 21 24 35" src="https://user-images.githubusercontent.com/52576276/201521523-b32beba7-5955-4bdb-a887-93050c389e32.png">
 
 Rectangle stands for entity set, with attributes listed below. The top attribute with an underline represents the primary key for each entity. The relationships are linked with lines. For example, the user to Comment entity is mandatory to many optional relationships since users may or may not have written comments. This applies to the rest of the entities. 
+models.py
+Product: added ‘rateCount’ that stores the total number of rates posted to a product. 
+Rate: Added ‘averageScore’ that stores the average score of the newly posted rate. Added ‘created_at’ that stores the created time or the last edited time of the rate.
  
 ## View
 <img width="991" alt="스크린샷 2022-11-13 21 26 13" src="https://user-images.githubusercontent.com/52576276/201521578-56d23c21-2039-4832-9f77-6bc13c057c55.png">
