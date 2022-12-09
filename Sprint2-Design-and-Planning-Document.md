@@ -158,67 +158,7 @@ User | /signup/ | X | Create new user | X | X
   | /token/ | Get token | X | X | X
   | /requestUser/ | Get information of request.user | X | X | X
   | /userlist/ | Get all users’ information as  list | X | X | X
-Model | API | GET | POST | PUT | DELETE
--- | -- | -- | -- | -- | --
-User | /signup/ | X | Create new user | X | X
-  | /signin/ | X | Sign in | X | X
-  | /signout/ | Sign out Logged in User | X | X | X
-  | /token/ | Get token | X | X | X
-  | /requestUser/ | Get information of request.user | X | X | X
-  | /userlist/ | Get all users’ information as  list | X | X | X
   | /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
-Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
-  | /rate/user/ | Get a list of rates that a specific user posted | X | X | X
-Model | API | GET | POST | PUT | DELETE
--- | -- | -- | -- | -- | --
-User | /signup/ | X | Create new user | X | X
-  | /signin/ | X | Sign in | X | X
-  | /signout/ | Sign out Logged in User | X | X | X
-  | /token/ | Get token | X | X | X
-  | /requestUser/ | Get information of request.user | X | X | X
-  | /userlist/ | Get all users’ information as  list | X | X | X
-  | /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
-Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
-  | /rate/user/ | Get a list of rates that a specific user posted | X | X | X
-  | /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
-Model | API | GET | POST | PUT | DELETE
--- | -- | -- | -- | -- | --
-User | /signup/ | X | Create new user | X | X
-  | /signin/ | X | Sign in | X | X
-  | /signout/ | Sign out Logged in User | X | X | X
-  | /token/ | Get token | X | X | X
-  | /requestUser/ | Get information of request.user | X | X | X
-  | /userlist/ | Get all users’ information as  list | X | X | X
-  | /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
-Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
-Model | API | GET | POST | PUT | DELETE
--- | -- | -- | -- | -- | --
-User | /signup/ | X | Create new user | X | X
-  | /signin/ | X | Sign in | X | X
-  | /signout/ | Sign out Logged in User | X | X | X
-  | /token/ | Get token | X | X | X
-  | /requestUser/ | Get information of request.user | X | X | X
-  | /userlist/ | Get all users’ information as  list | X | X | X
-  | /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
-Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
-  | /rate/user/ | Get a list of rates that a specific user posted | X | X | X
-  | /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
-  | /rate/:rate_id/ | Get a specific rate | X | Edit a specific rate | Delete a specific rate
-Product | /product/ | Get product list | X | X | X
-  | /product/:product_id/ | Get a product’s information by a product_id | X | Edit a product’s averageScore | X
-  | /product/:mainCategory/ | Get a list of specific maincategory’s products | X | X | X| /rate/user/ | Get a list of rates that a specific user posted | X | X | X
-  | /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
-  | /rate/:rate_id/ | Get a specific rate | X | Edit a specific rate | Delete a specific rate
-Product | /product/ | Get product list | X | X | X
-  | /product/:product_id/ | Get a product’s information by a product_id | X | Edit a product’s averageScore | X
-  | /product/:mainCategory/ | Get a list of specific maincategory’s products | X | X | X| /rate/:rate_id/ | Get a specific rate | X | Edit a specific rate | Delete a specific rate
-Product | /product/ | Get product list | X | X | X
-  | /product/:product_id/ | Get a product’s information by a product_id | X | Edit a product’s averageScore | X
-  | /product/:mainCategory/ | Get a list of specific maincategory’s products | X | X | X| /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
-  | /rate/:rate_id/ | Get a specific rate | X | Edit a specific rate | Delete a specific rate
-Product | /product/ | Get product list | X | X | X
-  | /product/:product_id/ | Get a product’s information by a product_id | X | Edit a product’s averageScore | X
-  | /product/:mainCategory/ | Get a list of specific maincategory’s products | X | X | X| /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
 Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
   | /rate/user/ | Get a list of rates that a specific user posted | X | X | X
   | /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
@@ -226,7 +166,7 @@ Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
 Product | /product/ | Get product list | X | X | X
   | /product/:product_id/ | Get a product’s information by a product_id | X | Edit a product’s averageScore | X
   | /product/:mainCategory/ | Get a list of specific maincategory’s products | X | X | X
-
+  
 </div></b>
 
 ## Implementation Plan 
