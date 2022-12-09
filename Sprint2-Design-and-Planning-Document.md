@@ -39,21 +39,26 @@ If the user enters searching keywords in searchingBox, then show the result that
 If the user clicks my Page Button, show personal page information.
  
 ### Main Page ( ‘/home’)
-shows product block list with two sorted methods, one for the newest products, and one for the hottest products. 
+In the Main Page, we show randomly selected 4 products and up to 4 recommended products. 
 If the user clicks a certain product block, show the detail product on the Product Detail Page.
-If the user clicks the ‘moveRight’ or ‘moveLeft  button, then other products matched with a certain filter will be presented in order.
+
+### Total Page( ‘/total’)
+The total page shows all the products in the CU site with sorting buttons. The sorting is provided with most popular products, highest rate, highest and lowest scores sorting filter.
  
 ### Category Page( ‘/category/:mainCategory/’)
 shows product block list in grid style that matches filters of mainCategory.
 If the user clicks a certain product block, it shows a detailed product in the Product Detail Page.
-If the user clicks the page index button, it shows up to 32 products.
+In each Category Page, all products are shown at once instead of showing them with a page index. There are sorting buttons with most popular products, highest rate, highest and lowest scores sorting filter.
  
 ### Search Result Page( ‘/searchProduct/:searchingKey’)
 shows product block list in grid style that matches certain filters like searching result products.
 If the user clicks a certain product block, it shows a detailed product in the Product Detail Page.
  
 ### Product Detail Page( ‘/productDetail/:id/’)
-Product Detail Page performs four components. One is to see the detail of product(ProductBlock.tsx), another is the personal rate to the product(RatingForm.tsx), third is to show the total Rating(TotalRatingList.tsx), and  a list of all reviews by users on that product(ReviewList.tsx). The only component that changes based on the state of user is RatingForm. 
+Product Detail Page performs four components. One is to see the detail of product(ProductBlock.tsx), another is the personal rate to the product(RatingForm.tsx), third is to show the total scores(TotalScoreList.tsx), and  a list of all reviews by users on that product(ReviewList.tsx). The components that changes based on the state of user are RatingForm and the ReviewList.
+RatingForm which was originally in a single file is divided into 4 files, each with different states of before creating rate, creating rate, editing rate and after rating. Also, there is Rating Layout that calls each state of rate by checking whether user has rated a product. 
+For Review List, 4 Buttons(togglePicture, likeButtonClick, recentButtonClick, pictureButtonclick) are newly made for sorting and toggling down. Also, useEffect is used 1. to set setRates the filteredRates that contains only the rates that are related to the product.  2. dispatch fecthUserLikedRate to get only the rates that a current user liked and show the heart in the right color(white/red) whenever the user enters the Product Detail Page.
+
 If the user did not leave a rate
 If the user clicks clicks “내 평가 남기러 가기” button, user can leave review for the product. 
 It shows “저장”button “취소”button. If the user clicks “저장” button, the review is saved. If the user clicks “취소”button, the user goes back to seeing “내 평가 남기러 가기” button.
@@ -64,9 +69,8 @@ If user clicks “평가 삭제”button, the review is deleted and user will se
 ### My Page(‘/user/:id’)
 shows products that the user rated and comments that a user liked.
 If the user clicks a certain product block, it leads to its Product Detail Page.
-If the user clicks the 'MoveRight’ or ‘MoveLeft’ button, it places the next product block in the middle. 
 If the user clicks a certain review block, it leads to its Product Detail Page.
-If the user clicks the page index button, it shows up to 5 reviews for each. 
+Users are able to fix personal information. Also the comment blocks show user’s liked comments are shown with productBlock and liked comments one by one. The product block and comment lists are shown at once instead of page index. Also the user survey editing form is shown in modal.
  
 
 ## Controller
