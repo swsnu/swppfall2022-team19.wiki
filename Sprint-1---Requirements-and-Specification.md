@@ -1,7 +1,7 @@
 
-# LET ME CU 2.0
+# LET ME CU 2.1
 Requirements and Specification
-11/13/2022
+12/10/2022
 
 
 ## Project Abstract
@@ -33,7 +33,7 @@ When the user enter wrong Sign In Information,
 Then the user will see an Alert message.
 	
  
-### _Feature 2 : Sign Up_
+### Feature 2: Sign Up
 - Actors: Regular Users
 - Precondition: Users who are not registered.
 - Trigger: _Click Register Button in SignUp Page._
@@ -53,7 +53,7 @@ Then the user is directed to the SignIn page.
 - Exceptions: No Searching keywords are entered and click Searching Button.
 - Acceptance Test: When the user enters more than one key word and clicks Search Button in Header, then users will direct to pages with a grid list of products. The products are shown in lexicographical order.
  
-### _Feature 2: Home Button (Logo Button)_
+### Feature 2: Home Button (Logo Button)
 - Actors: Regular Users 
 - Precondition: Users who are logged in.
 - Trigger: Click Home Button in Header. 
@@ -84,13 +84,22 @@ Then the user is directed to the SignIn page.
 	
 
 ## HOME Page
-### Feature: To check the latest and most popular products, to check recommended products specified to the user, and to see the details of each products
+### Feature 1: To check randomly recommended products.
 - Actors: Regular Users
-- Precondition: No precondition is needed. This feature exists in the Home page.
+- Precondition: Users who are logged in 
 - Trigger: No Trigger is needed. This feature exists in the Home page.
-- Scenario: When User enters the Home page, the user sees two containers where products are listed. The one is for all users, and the other is for recommended products for the logged in user. 
+- Scenario: When User enters the Home page, the user sees two containers where products are listed. The upper one is for the randomly recommended products. If the user clicks the ‘newRandomButton’, the product list is updated and shows newly recommended random products.
+- Exceptions: No Exception is needed. This feature exists in the Home page.
+Acceptance Test: When User first enters the Home page, two containers where products are listed. By clicking one product, direct to the Product Detail Page.
+
+### Feature 2: to check recommended products specified to the user
+- Actors: Regular Users
+- Precondition: Users who are logged in 
+- Trigger: No Trigger is needed. This feature exists in the Home page.
+- Scenario: When User enters the Home page, the user sees two containers where products are listed. The one at the bottom is for the recommended products specified to the user. This recommendation is based on the user survey result. 
 - Exceptions: No Exception is needed. This feature exists in the Home page.
 - Acceptance Test: When User first enters the Home page, two containers where products are listed. By clicking one product, direct to the Product Detail Page.
+
 
 ## Category Page
 ### Feature 1: Show a grid of products
@@ -213,7 +222,7 @@ When a user clicks the product, then the user should see the Product Detail
 Page of that product.
 
 
-### _Feature 2: See Review that a user liked_
+### Feature 2: See Review that a user liked
 - Actors: Regular user
 - Precondition: User is logged in
 - Trigger: User clicks the myPage Button
@@ -227,6 +236,13 @@ When the user gets into My Page, then the user should see the
 reviews the user liked with the recent ones on top.
 When the user clicks the index number, then the user should see the reviews that are written more earlier.
 
+### Feature 3: Change user survey result(User information)
+- Actors: Regular user
+- Precondition: User is logged in 
+- Trigger: User clicks ‘사용자 정보 수정하기’ button
+- Scenario: When the user signed up, the user should answer to the user survey which is used for product recommendation specified to the user. If user wants to change the survey result, the user gets into My Page and click the ‘사용자 정보 수정하기’ button. By clicking the button, user survey modal is popped up and the user can change the survey result on the modal.
+- Exceptions: No Exception is needed. This feature exists in the My PAge.
+- Acceptance Test: When the user gets into My Page, then the user should see the ‘사용자 정보 수정하기’ button at the bottom. 
 
 
 
