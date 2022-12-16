@@ -165,7 +165,7 @@ User | /signup/ | X | Create new user | X | X
   | /token/ | Get token | X | X | X
   | /requestUser/ | Get information of request.user | X | X | X
   | /userlist/ | Get all users’ information as  list | X | X | X
-  | /newSurvey/<int:user_id>/ | X | Put a user's changed survey result | X | X
+  | /newSurvey/<int:user_id>/ | X | X | Put a user's changed survey result | X
 Rate | /rate/ | get all rates(reviews) | Post user’s rate | X | X
   | /rate/user/ | Get a list of rates that a specific user posted | X | X | X
   | /rate/liked/ | Get a list of rates that a specific user liked | X | X | X
